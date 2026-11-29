@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10182d">
+  <title>System Health | CloudAtlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="/"><span class="brand-mark">✣</span><span>cloud<span class="brand-light">atlas</span></span></a>
+    <div class="side-label">WORKSPACE</div>
+    <nav class="side-nav"><a class="nav-link" href="/"><span class="nav-icon">⌂</span>Overview</a><a class="nav-link" href="/services.html"><span class="nav-icon">▦</span>Service catalog</a><a class="nav-link active" href="/status.html"><span class="nav-icon">◉</span>System health</a></nav>
+    <div class="sidebar-bottom"><div class="side-label">PROJECT</div><div class="project-chip"><span class="project-dot"></span><span><b>Cloud Catalog</b><small>Student workspace</small></span></div><div class="profile-mini"><div class="avatar">DP</div><div><b>Devadarshini P</b><small>Developer</small></div></div></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><div><span class="eyebrow">WORKSPACE / MONITORING</span><h1>System health</h1></div><div class="topbar-right"><span class="live-pill"><i></i> Live check</span><div class="top-avatar">DP</div></div></header>
+    <section class="status-hero"><div class="status-emblem">✓</div><div><span class="eyebrow">CURRENT PLATFORM STATE</span><h2 id="status-title">Checking system health…</h2><p id="status-subtitle">Contacting the Cloud Catalog status endpoint.</p></div><span class="status-badge" id="status-badge">CHECKING</span></section>
+    <section class="section-heading status-heading"><div><span class="eyebrow">RUNTIME INFORMATION</span><h2>Environment details</h2></div><button class="refresh-btn" id="refresh-status">↻ Refresh status</button></section>
+    <section class="detail-grid">
+      <article class="detail-card"><span class="detail-icon purple">◉</span><span class="detail-label">SERVICE STATUS</span><strong id="detail-status">Checking…</strong><small>Health endpoint response</small></article>
+      <article class="detail-card"><span class="detail-icon blue">☁</span><span class="detail-label">ENVIRONMENT</span><strong id="detail-environment">—</strong><small>Deployment environment</small></article>
+      <article class="detail-card"><span class="detail-icon orange">♙</span><span class="detail-label">DEVELOPER</span><strong id="detail-developer">—</strong><small>Application owner</small></article>
+    </section>
+    <section class="panel response-panel"><div class="panel-heading"><div><span class="eyebrow">API RESPONSE</span><h2>Health check payload</h2></div><span class="json-tag">JSON</span></div><pre id="status-json">Waiting for API response…</pre><div class="response-footer"><span class="health-dot"></span> Response from <code>GET /api/status</code><a href="/api/status" target="_blank" rel="noreferrer">Open endpoint ↗</a></div></section>
+    <footer class="footer"><span>© 2026 CloudAtlas · Enterprise Cloud Service Catalog</span><span>Built with Node.js & Express</span></footer>
+  </main>
+</div>
+</body>
+</html>
